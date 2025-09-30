@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <title>CRDS</title>
+
+    <style>
+        body {
+            background-color: #3778b8a4 !important;
+            color: rgba(17, 1, 1, 0.534) !important;
+        }
+    </style>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+
+
+    <div class="container my-5">
+        <h1 class="text-center mb-4">📦 Product Manager</h1>
+        <div class="mb-3">
+            <label for="productNameInput" class="my-2">Product Name :</label>
+            <input type="text" placeholder="Product Name" class="form-control mb-1" id="productNameInput">
+            <p id="productNameEx" class="alert alert-danger py-0 d-none">This data is Not Vaild</p>
+
+        </div>
+        <div class="mb-3">
+            <label for="productPriceInput" class="my-2">Product Price :</label>
+            <input type="number" placeholder="Product Price" class="form-control mb-3" id="productPriceInput">
+            <p id="productPriceEx" class="alert alert-danger py-0 d-none">This data is Not Vaild</p>
+        </div>
+        <div class="mb-3">
+            <label for="productCategoryInput" class="my-2">Product Category :</label>
+            <input type="text" placeholder="Product Category" class="form-control mb-3" id="productCategoryInput">
+            <p id="productCategoryEx" class="alert alert-danger py-0 d-none">This data is Not Vaild</p>
+        </div>
+        <div class="mb-3">
+            <label for="productDescInput" class="my-2">ProductDesc :</label>
+            <textarea type="text" placeholder="Product Description" class="form-control mb-3"
+                id="productDescInput"></textarea>
+            <p id="productDesEx" class="alert alert-danger py-0 d-none">This data is Not Vaild</p>
+
+
+        </div>
+
+        <button id="addProduct" class="btn btn-dark ms-auto d-block" onclick="addProduct()">AddProduct</button>
+
+        <input id="searchInput" type="text" class="form-control w-50 m-auto  " placeholder="Search..."
+            onkeyup="displayProduct()">
+        <!-- onkeyup=>دي بتتنفذ لما ادوس علي الحرف واول لما اشيل ايدي من عليه تبدا دي تشتعغل  -->
+
+        <table class="table text-white text-center ">
+            <thead>
+                <th>Index</th>
+                <th>Product Name </th>
+                <th>Product Price </th>
+                <th>Product Category </th>
+                <th>Product Desc </th>
+                <th>Update</th>
+                <th>Delete</th>
+            </thead>
+            <tbody id="tBody">
+                >
+            </tbody>
+        </table>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/index.js"></script>
+    <!-- <script src="js/bootstrap.bundle.min.js"></script> -->
+
+</body>
+
+</html>
